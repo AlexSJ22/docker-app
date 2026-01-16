@@ -1,0 +1,4 @@
+[submodule "TSTWEB"]
+	path = TSTWEB
+	url = https://github.com/AlexSJ22/TSTWEB.git
+	branch= docker
